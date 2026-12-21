@@ -69,10 +69,10 @@
     "javaClasspath": ""
   },
   "launcherName": "TSBCPlay Canary",
-  "latestLauncherVersion": "1.0.7.Canary2",
-  "launcherDownloadUrl": "https://github.com/tenstudiosbc/TSBCPlay-Manifest/releases/download/V1.0.7.Canary2/TSBCPlay1.0.7.Canary2.zip",
+  "latestLauncherVersion": "1.0.8",
+  "launcherDownloadUrl": "https://github.com/tenstudiosbc/TSBCPlay-Manifest/releases/download/v1.0.8/TSBCPlay1.0.8.zip",
   "patchNotesUrl": "https://github.com/tenstudiosbc/TSBCPlay-Manifest/blob/main/patch-notes.md",
-  "minimumSupportedLauncherVersion": "1.0.7.Canary2",
+  "minimumSupportedLauncherVersion": "1.0.8",
   "maintenanceMode": false,
   "maintenanceMessage": "The Launcher is under maintance due to www/index.html wasnt found even on expected locations, please be patient while we resolved this",
   "games": [
